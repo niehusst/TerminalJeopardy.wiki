@@ -5,7 +5,7 @@
 {
  - construct and send metadata_t to clients
  - send 5 category name strings 1-by-1 (same order as filled out in the category field of the metadata_t struct)
-    if game is determined to be over:
+    * if game is determined to be over:
     * send array of integer scores to the clients
     * send int array of sizes of usernames (order corresponding to scores)
     * send each username string 1-by-1 (order corresponding to scores)
